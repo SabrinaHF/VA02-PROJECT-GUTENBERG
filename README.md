@@ -20,9 +20,9 @@ Projeto desenvolvido para a avaliação final da disciplina de Qualidade de Soft
 
 O sistema testado foi o [Project Gutenberg](https://www.gutenberg.org/), uma biblioteca digital pública.
 
-Para tal, foi usada como obra de referência e ficha bibliográfica o livro Dom Casmurro, de Machado de Assis, eBook nº 55752.
+Os testes utilizam duas obras como referência: Dom Casmurro, de Machado de Assis (eBook nº 55752), usado nos cenários de busca, consulta à ficha bibliográfica e leitura online. Pride and Prejudice, de Jane Austen (eBook nº 1342), usado para validar o envio de uma busca pelo botão Go!.
 
-Os testes se distiguem em: busca no catálogo, a ficha bibliográfica e a leitura online.
+Os testes estão organizados em três grupos: Busca no catálogo, Ficha bibliográfica e Leitura e formatos.
 
 ## Regras de negócio
 
