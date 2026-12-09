@@ -1,6 +1,6 @@
 # Seleção Técnica Final – Automação de Qualidade
 
-Projeto desenvolvido para a avaliação final da disciplina de Qualidade de Software. Automatiza testes funcionais ponta a ponta (E2E) do e-commerce [Estante Virtual](https://www.estantevirtual.com.br/), utilizando JavaScript, Cypress e a estrutura nativa do Mocha (`describe`, `context` e `it`).
+Projeto desenvolvido para a avaliação final da disciplina de Qualidade de Software. Automatiza testes funcionais ponta a ponta (E2E) da biblioteca digital pública [Project Gutenberg](https://www.gutenberg.org/), utilizando JavaScript, Cypress e a estrutura nativa do Mocha (`describe`, `context` e `it`).
 
 ## Equipe
 

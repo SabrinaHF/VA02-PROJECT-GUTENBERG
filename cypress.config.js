@@ -2,7 +2,7 @@ const { defineConfig } = require("cypress");
 
 module.exports = defineConfig({
   e2e: {
-    baseUrl: "https://www.estantevirtual.com.br",
+    baseUrl: "https://www.gutenberg.org/",
     supportFile: "cypress/support/e2e.js",
     viewportWidth: 1366,
     viewportHeight: 768,
